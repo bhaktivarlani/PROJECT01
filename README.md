@@ -1,2 +1,3 @@
-# PROJECT01
-GETTING STARTED 
+# My First GitHub Repository
+
+Hello! I'm learning GitHub.
